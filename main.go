@@ -15,7 +15,7 @@ func main() {
 
 	opts := &plugin.ServeOpts{
 		Debug:        debug,
-		ProviderAddr: "registry.terraform.io/cyrilgdn/rabbitmq",
+		ProviderAddr: "registry.terraform.io/elkbullwinkle/rabbitmq",
 		ProviderFunc: rabbitmq.Provider,
 	}
 

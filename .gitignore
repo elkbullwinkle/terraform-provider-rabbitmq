@@ -25,6 +25,8 @@ website/node_modules
 *.test
 *.iml
 
+compile.sh
+
 website/vendor
 
 # Test exclusions
